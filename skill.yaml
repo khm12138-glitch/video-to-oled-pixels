@@ -1,0 +1,5 @@
+name: "video-to-oled-pixels"
+title: "Video to OLED Pixels"
+description: "Turn a video of people into a black and white pixel animation that plays on the ESP32-S3 0.96 inch OLED, with a shaking title start screen and BOOT control."
+category: "Work and knowledge"
+include_in_prompt: true
